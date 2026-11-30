@@ -820,3 +820,12 @@ input {
   visibility: visible;
   transform: translateY(0);
 }
+
+.title {
+  display: flex;
+  width: 100%;
+}
+
+.ODS {
+  margin-left: 30vw;
+}
